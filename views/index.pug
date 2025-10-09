@@ -1,0 +1,16 @@
+extends layout
+
+block content
+  if registrations.length
+    table.listing-table.table.table-dark.table-striped.mt-4
+      thead
+        tr
+          th Name
+          th Email
+      tbody
+        each registration in registrations
+          tr
+            td= registration.name
+            td= registration.email
+  else
+    p.mt-4.text-muted No registrations yet :(
